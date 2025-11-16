@@ -1,0 +1,308 @@
+/* Variables para un diseño moderno y profesional (PALETA: Esmeralda y Carbón) */
+:root {
+    --primary-color: #00b894;  /* Verde Esmeralda Vibrante (Énfasis) */
+    --secondary-color: #2d3436; /* Carbón Profundo (Fondo Oscuro) */
+    --accent-color: #0984e3;   /* Azul Eléctrico (Acentos e Íconos) */
+    --dark-color: #212529;
+    --light-color: #f5f6fa; /* Fondo General Muy Claro */
+    --card-bg: #ffffff;
+    --font-header: 'Montserrat', sans-serif;
+    --font-body: 'Roboto', sans-serif;
+    --shadow-light: 0 4px 15px rgba(0, 0, 0, 0.1);
+    --shadow-hover: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* Reset, Scroll y Base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--font-body);
+    line-height: 1.65;
+    background-color: var(--light-color);
+    color: var(--dark-color);
+    font-size: 17px;
+}
+
+/* --- Navigation Bar (Sticky) --- */
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color: var(--secondary-color);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+    padding: 1rem 0;
+}
+
+.nav-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: var(--primary-color);
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: 400;
+    transition: color 0.3s, border-bottom 0.3s;
+    padding-bottom: 5px;
+    border-bottom: 2px solid transparent;
+}
+
+.nav-links a:hover {
+    color: var(--primary-color);
+    border-bottom: 2px solid var(--primary-color);
+}
+
+/* --- Header (Encabezado con fondo dinámico) --- */
+header {
+    background: var(--secondary-color) url('https://picsum.photos/1600/600/?blur=3') no-repeat center center/cover; 
+    color: white;
+    padding: 6rem 0 4rem;
+    text-align: center;
+    box-shadow: inset 0 0 0 2000px rgba(0, 0, 0, 0.6);
+}
+
+header h1 {
+    font-size: 3rem;
+    text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.8);
+}
+
+/* --- Secciones y Títulos --- */
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.section-padding {
+    padding: 50px 0;
+}
+
+.dark-module {
+    background-color: var(--secondary-color);
+    color: var(--light-color);
+}
+
+.module h2 {
+    color: var(--accent-color);
+    text-align: center;
+    margin-bottom: 3rem;
+    font-size: 2.2rem;
+}
+
+.dark-module h2 {
+    color: var(--primary-color);
+}
+
+.icon-title {
+    margin-right: 10px;
+    color: var(--primary-color);
+}
+
+/* --- Tarjetas (Cards) con efecto dinámico --- */
+.card {
+    background: var(--card-bg);
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: var(--shadow-light);
+    margin-bottom: 25px;
+    border-left: 6px solid var(--primary-color);
+    transition: all 0.4s ease-in-out; 
+}
+
+.card:hover {
+    transform: translateY(-8px) scale(1.01);
+    box-shadow: var(--shadow-hover);
+}
+
+.dark-module .light-card {
+    color: var(--dark-color);
+    border-left-color: var(--accent-color);
+}
+
+.card h3 {
+    color: var(--dark-color);
+    font-size: 1.4rem;
+    margin-bottom: 1rem;
+    border-bottom: 1px solid #e0e0e0;
+    padding-bottom: 0.8rem;
+}
+
+/* --- ESTILOS DE IMAGENES PARA MEJOR ACOMODO --- */
+.card-image {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9; /* Base wide-screen ratio for general cards */
+    border-radius: 6px;
+    margin-top: 20px;
+    object-fit: cover; /* Asegura que la imagen llene el espacio sin distorsión */
+}
+
+.image-shadow {
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+/* ------------------------------------------- */
+
+/* Estilos de Alerta */
+.highlight-box {
+    padding: 15px;
+    border-radius: 5px;
+    margin-top: 15px;
+    font-style: italic;
+    background-color: #e6f7ff;
+    border: 1px solid var(--accent-color);
+}
+
+.warning-box {
+    padding: 15px;
+    border-radius: 5px;
+    margin-top: 15px;
+    font-style: italic;
+    background-color: #fff3cd;
+    border: 1px solid #ffc107;
+    color: #856404;
+}
+
+.alert-card {
+    border-left-color: #e63946;
+    background-color: #ffeeee;
+}
+.alert-card h3 {
+    color: #e63946;
+}
+
+/* Listas y Footer (sin cambios) */
+ul, ol {
+    margin: 15px 0 15px 25px;
+    list-style-position: outside;
+}
+
+hr {
+    border: 0;
+    height: 1px;
+    background-image: linear-gradient(to right, rgba(0, 0, 0, 0), var(--primary-color), rgba(0, 0, 0, 0));
+}
+
+footer {
+    background: var(--dark-color);
+    color: var(--light-color);
+    text-align: center;
+    padding: 1.5rem 0;
+    margin-top: 0;
+}
+
+.final-reflection {
+    font-weight: 700;
+    text-align: center;
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 5px;
+    background-color: var(--light-color);
+    color: var(--primary-color);
+    border: 2px dashed var(--primary-color);
+}
+
+.back-to-top {
+    display: none;
+}
+
+/* --- Layouts Responsivos con Grid --- */
+.grid-layout {
+    display: grid;
+    gap: 30px;
+    grid-template-columns: 1fr;
+}
+
+.full-width-card {
+    grid-column: 1 / -1;
+}
+
+/* Media Query para Tabletas y Escritorio (768px y más) */
+@media (min-width: 768px) {
+    header h1 {
+        font-size: 3.5rem;
+    }
+    
+    .module h2 {
+        font-size: 2.5rem;
+    }
+
+    /* Distribución de columnas para secciones */
+    .two-cols-wide {
+        grid-template-columns: 2fr 1fr;
+    }
+
+    /* SECCIONES CON IMAGEN AL LADO (TRANS & LÍMITES) */
+    .two-cols-half, .limits-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr; /* 50/50 o 1.5fr 1fr */
+        align-items: center; /* CENTRADO VERTICAL CLAVE */
+    }
+
+    .limits-grid {
+        grid-template-columns: 1.5fr 1fr;
+    }
+
+    .col-image {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        height: 100%;
+    }
+    
+    .col-image .card-image {
+        aspect-ratio: 4 / 3; /* Ratio más cuadrado para quedar bien junto al texto */
+        margin-top: 0; /* Elimina el margen superior redundante */
+        max-height: 400px; /* Limita la altura máxima en desktop */
+        width: 100%;
+    }
+    
+    /* Regresa la imagen de la primera sección a su ratio original si aplica */
+    .content-card .card-image {
+        aspect-ratio: 16 / 9;
+    }
+
+    /* Botón Volver al inicio */
+    .back-to-top {
+        display: block;
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+        background-color: var(--accent-color);
+        color: white;
+        border-radius: 50%;
+        width: 50px;
+        height: 50px;
+        line-height: 50px;
+        text-align: center;
+        font-size: 1.5rem;
+        box-shadow: var(--shadow-light);
+        transition: all 0.3s;
+    }
+
+    .back-to-top:hover {
+        background-color: var(--primary-color);
+        color: var(--dark-color);
+    }
+}
+
+@media (min-width: 1024px) {
+    header {
+        padding: 8rem 0 6rem;
+    }
+}
